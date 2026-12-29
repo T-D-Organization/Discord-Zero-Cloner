@@ -31,6 +31,12 @@ requests>=2.31.0
 colorama>=0.4.6
 ```
 
+## Support:
+
+• Read this README fully first
+• Join [https://discord.gg/uakr5NWqhR](https://discord.gg/uakr5NWqhR) for any issue
+• Contact tool author directly (𝓚𝓔𝓡𝓝𝓔𝓛 & 𝓗𝓐𝓡𝓡𝓨)
+
 ## Disclaimer
 
 See [LICENSE](LICENSE) for terms. Use only on servers you own or have explicit permission to test.
